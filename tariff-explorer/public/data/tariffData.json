@@ -1,0 +1,335 @@
+{
+  "countries": {
+    "USA": {
+      "name": "United States",
+      "averageTariff": 3.4,
+      "tradeVolume": 2500000000000,
+      "relations": {
+        "CHN": {
+          "importTariff": 19.3,
+          "exportTariff": 7.2,
+          "tradeVolume": 650000000000
+        },
+        "CAN": {
+          "importTariff": 0.8,
+          "exportTariff": 0.6,
+          "tradeVolume": 550000000000
+        },
+        "MEX": {
+          "importTariff": 0.9,
+          "exportTariff": 0.7,
+          "tradeVolume": 520000000000
+        },
+        "JPN": {
+          "importTariff": 2.1,
+          "exportTariff": 1.7,
+          "tradeVolume": 220000000000
+        },
+        "DEU": {
+          "importTariff": 2.5,
+          "exportTariff": 3.0,
+          "tradeVolume": 180000000000
+        }
+      }
+    },
+    "CHN": {
+      "name": "China",
+      "averageTariff": 7.5,
+      "tradeVolume": 2400000000000,
+      "relations": {
+        "USA": {
+          "importTariff": 7.2,
+          "exportTariff": 19.3,
+          "tradeVolume": 650000000000
+        },
+        "JPN": {
+          "importTariff": 5.6,
+          "exportTariff": 3.2,
+          "tradeVolume": 320000000000
+        },
+        "KOR": {
+          "importTariff": 6.1,
+          "exportTariff": 7.5,
+          "tradeVolume": 290000000000
+        },
+        "DEU": {
+          "importTariff": 5.8,
+          "exportTariff": 4.2,
+          "tradeVolume": 220000000000
+        },
+        "AUS": {
+          "importTariff": 3.2,
+          "exportTariff": 4.5,
+          "tradeVolume": 180000000000
+        }
+      }
+    },
+    "DEU": {
+      "name": "Germany",
+      "averageTariff": 4.2,
+      "tradeVolume": 1800000000000,
+      "relations": {
+        "FRA": {
+          "importTariff": 0.0,
+          "exportTariff": 0.0,
+          "tradeVolume": 220000000000
+        },
+        "USA": {
+          "importTariff": 3.0,
+          "exportTariff": 2.5,
+          "tradeVolume": 180000000000
+        },
+        "CHN": {
+          "importTariff": 4.2,
+          "exportTariff": 5.8,
+          "tradeVolume": 220000000000
+        },
+        "NLD": {
+          "importTariff": 0.0,
+          "exportTariff": 0.0,
+          "tradeVolume": 190000000000
+        },
+        "ITA": {
+          "importTariff": 0.0,
+          "exportTariff": 0.0,
+          "tradeVolume": 160000000000
+        }
+      }
+    },
+    "JPN": {
+      "name": "Japan",
+      "averageTariff": 2.8,
+      "tradeVolume": 1200000000000,
+      "relations": {
+        "CHN": {
+          "importTariff": 3.2,
+          "exportTariff": 5.6,
+          "tradeVolume": 320000000000
+        },
+        "USA": {
+          "importTariff": 1.7,
+          "exportTariff": 2.1,
+          "tradeVolume": 220000000000
+        },
+        "KOR": {
+          "importTariff": 2.2,
+          "exportTariff": 2.5,
+          "tradeVolume": 90000000000
+        },
+        "AUS": {
+          "importTariff": 2.0,
+          "exportTariff": 1.8,
+          "tradeVolume": 80000000000
+        },
+        "THA": {
+          "importTariff": 1.9,
+          "exportTariff": 2.3,
+          "tradeVolume": 60000000000
+        }
+      }
+    },
+    "GBR": {
+      "name": "United Kingdom",
+      "averageTariff": 3.5,
+      "tradeVolume": 1000000000000,
+      "relations": {
+        "DEU": {
+          "importTariff": 0.0,
+          "exportTariff": 0.0,
+          "tradeVolume": 130000000000
+        },
+        "USA": {
+          "importTariff": 2.0,
+          "exportTariff": 2.2,
+          "tradeVolume": 120000000000
+        },
+        "NLD": {
+          "importTariff": 0.0,
+          "exportTariff": 0.0,
+          "tradeVolume": 90000000000
+        },
+        "FRA": {
+          "importTariff": 0.0,
+          "exportTariff": 0.0,
+          "tradeVolume": 82000000000
+        },
+        "CHN": {
+          "importTariff": 3.8,
+          "exportTariff": 4.2,
+          "tradeVolume": 80000000000
+        }
+      }
+    },
+    "FRA": {
+      "name": "France",
+      "averageTariff": 3.8,
+      "tradeVolume": 950000000000,
+      "relations": {
+        "DEU": {
+          "importTariff": 0.0,
+          "exportTariff": 0.0,
+          "tradeVolume": 220000000000
+        },
+        "ESP": {
+          "importTariff": 0.0,
+          "exportTariff": 0.0,
+          "tradeVolume": 120000000000
+        },
+        "ITA": {
+          "importTariff": 0.0,
+          "exportTariff": 0.0,
+          "tradeVolume": 95000000000
+        },
+        "USA": {
+          "importTariff": 2.7,
+          "exportTariff": 2.9,
+          "tradeVolume": 90000000000
+        },
+        "CHN": {
+          "importTariff": 3.6,
+          "exportTariff": 4.5,
+          "tradeVolume": 85000000000
+        }
+      }
+    },
+    "IND": {
+      "name": "India",
+      "averageTariff": 13.8,
+      "tradeVolume": 850000000000,
+      "relations": {
+        "USA": {
+          "importTariff": 3.5,
+          "exportTariff": 2.8,
+          "tradeVolume": 120000000000
+        },
+        "CHN": {
+          "importTariff": 12.5,
+          "exportTariff": 14.2,
+          "tradeVolume": 110000000000
+        },
+        "ARE": {
+          "importTariff": 4.5,
+          "exportTariff": 5.2,
+          "tradeVolume": 70000000000
+        },
+        "SAU": {
+          "importTariff": 5.6,
+          "exportTariff": 6.8,
+          "tradeVolume": 40000000000
+        },
+        "SGP": {
+          "importTariff": 3.2,
+          "exportTariff": 4.1,
+          "tradeVolume": 28000000000
+        }
+      }
+    },
+    "CAN": {
+      "name": "Canada",
+      "averageTariff": 2.1,
+      "tradeVolume": 820000000000,
+      "relations": {
+        "USA": {
+          "importTariff": 0.6,
+          "exportTariff": 0.8,
+          "tradeVolume": 550000000000
+        },
+        "CHN": {
+          "importTariff": 3.8,
+          "exportTariff": 4.2,
+          "tradeVolume": 90000000000
+        },
+        "MEX": {
+          "importTariff": 0.3,
+          "exportTariff": 0.4,
+          "tradeVolume": 35000000000
+        },
+        "GBR": {
+          "importTariff": 2.6,
+          "exportTariff": 2.9,
+          "tradeVolume": 30000000000
+        },
+        "JPN": {
+          "importTariff": 1.8,
+          "exportTariff": 2.2,
+          "tradeVolume": 25000000000
+        }
+      }
+    },
+    "KOR": {
+      "name": "South Korea",
+      "averageTariff": 5.2,
+      "tradeVolume": 800000000000,
+      "relations": {
+        "CHN": {
+          "importTariff": 7.5,
+          "exportTariff": 6.1,
+          "tradeVolume": 290000000000
+        },
+        "USA": {
+          "importTariff": 3.2,
+          "exportTariff": 2.7,
+          "tradeVolume": 150000000000
+        },
+        "JPN": {
+          "importTariff": 2.5,
+          "exportTariff": 2.2,
+          "tradeVolume": 90000000000
+        },
+        "VNM": {
+          "importTariff": 4.8,
+          "exportTariff": 6.2,
+          "tradeVolume": 70000000000
+        },
+        "HKG": {
+          "importTariff": 1.5,
+          "exportTariff": 0.0,
+          "tradeVolume": 35000000000
+        }
+      }
+    },
+    "MEX": {
+      "name": "Mexico",
+      "averageTariff": 4.5,
+      "tradeVolume": 780000000000,
+      "relations": {
+        "USA": {
+          "importTariff": 0.7,
+          "exportTariff": 0.9,
+          "tradeVolume": 520000000000
+        },
+        "CHN": {
+          "importTariff": 5.8,
+          "exportTariff": 7.2,
+          "tradeVolume": 85000000000
+        },
+        "CAN": {
+          "importTariff": 0.4,
+          "exportTariff": 0.3,
+          "tradeVolume": 35000000000
+        },
+        "DEU": {
+          "importTariff": 1.8,
+          "exportTariff": 2.2,
+          "tradeVolume": 25000000000
+        },
+        "JPN": {
+          "importTariff": 2.5,
+          "exportTariff": 3.1,
+          "tradeVolume": 22000000000
+        }
+      }
+    }
+  },
+  "lastUpdated": "2025-04-03T17:00:00.000Z",
+  "categories": [
+    "Agriculture",
+    "Automobiles",
+    "Electronics",
+    "Textiles",
+    "Steel",
+    "Chemicals",
+    "Pharmaceuticals",
+    "Machinery"
+  ]
+} 

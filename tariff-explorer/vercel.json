@@ -1,0 +1,28 @@
+{
+  "name": "global-tariffs-explorer",
+  "version": 2,
+  "buildCommand": "npm run build",
+  "outputDirectory": ".next",
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/" }
+  ],
+  "env": {
+    "NODE_ENV": "production"
+  },
+  "github": {
+    "enabled": true,
+    "silent": false
+  },
+  "functions": {
+    "api/refresh-data/*.js": {
+      "memory": 1024,
+      "maxDuration": 10
+    }
+  },
+  "crons": [
+    {
+      "path": "/api/refresh-data",
+      "schedule": "0 0 * * *"
+    }
+  ]
+} 

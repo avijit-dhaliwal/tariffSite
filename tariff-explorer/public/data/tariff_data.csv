@@ -1,0 +1,186 @@
+Country,Region,Tariffs Charged to USA (%),Reciprocal Tariffs (%)
+China,Asia & Oceania,67,34
+European Union,Europe & Middle East,39,20
+Vietnam,Asia & Oceania,90,46
+Taiwan,Asia & Oceania,64,32
+Japan,Asia & Oceania,46,24
+India,Asia & Oceania,52,26
+South Korea,Asia & Oceania,50,25
+Thailand,Asia & Oceania,72,36
+Switzerland,Europe & Middle East,61,31
+Indonesia,Asia & Oceania,64,32
+Malaysia,Asia & Oceania,47,24
+Cambodia,Asia & Oceania,97,49
+United Kingdom,Europe & Middle East,10,10
+South Africa,Africa,60,30
+Brazil,Americas,10,10
+Bangladesh,Asia & Oceania,74,37
+Singapore,Asia & Oceania,10,10
+Israel,Europe & Middle East,33,17
+Philippines,Asia & Oceania,34,17
+Chile,Asia & Oceania,10,10
+Australia,Asia & Oceania,10,10
+Pakistan,Asia & Oceania,58,29
+Turkey,Europe & Middle East,10,10
+Sri Lanka,Asia & Oceania,88,44
+Colombia,Americas,10,10
+Peru,Americas,10,10
+Nicaragua,Americas,36,18
+Norway,Europe & Middle East,30,15
+Costa Rica,Americas,17,10
+Jordan,Europe & Middle East,40,20
+Dominican Republic,Americas,10,10
+United Arab Emirates,Europe & Middle East,10,10
+New Zealand,Asia & Oceania,20,10
+Argentina,Americas,10,10
+Ecuador,Americas,12,10
+Guatemala,Americas,10,10
+Honduras,Americas,10,10
+Madagascar,Africa,93,47
+Myanmar (Burma),Asia & Oceania,88,44
+Tunisia,Europe & Middle East,55,28
+Kazakhstan,Europe & Middle East,54,27
+Serbia,Europe & Middle East,74,37
+Egypt,Europe & Middle East,10,10
+Saudi Arabia,Europe & Middle East,10,10
+El Salvador,Americas,10,10
+Côte d'Ivoire,Africa,41,21
+Laos,Asia & Oceania,95,48
+Botswana,Africa,74,37
+Trinidad and Tobago,Americas,12,10
+Morocco,Africa,10,10
+Algeria,Europe & Middle East,59,30
+Oman,Europe & Middle East,10,10
+Uruguay,Americas,10,10
+Bahamas,Americas,10,10
+Lesotho,Africa,99,50
+Ukraine,Europe & Middle East,10,10
+Bahrain,Europe & Middle East,10,10
+Qatar,Europe & Middle East,10,10
+Mauritius,Asia & Oceania,80,40
+Fiji,Asia & Oceania,63,32
+Iceland,Europe & Middle East,10,10
+Kenya,Africa,10,10
+Liechtenstein,Europe & Middle East,73,37
+Guyana,Americas,76,38
+Haiti,Americas,10,10
+Bosnia and Herzegovina,Europe & Middle East,70,35
+Nigeria,Africa,27,14
+Namibia,Africa,42,21
+Brunei,Asia & Oceania,47,24
+Bolivia,Americas,20,10
+Panama,Americas,10,10
+Venezuela,Americas,29,15
+North Macedonia,Europe & Middle East,65,33
+Ethiopia,Africa,10,10
+Ghana,Africa,17,10
+Moldova,Europe & Middle East,61,31
+Angola,Africa,63,32
+Democratic Republic of the Congo,Africa,22,11
+Jamaica,Americas,10,10
+Mozambique,Africa,31,16
+Paraguay,Americas,10,10
+Zambia,Africa,33,17
+Lebanon,Europe & Middle East,10,10
+Tanzania,All Countries,10,10
+Iraq,Europe & Middle East,78,39
+Georgia,Europe & Middle East,10,10
+Senegal,Africa,10,10
+Azerbaijan,Europe & Middle East,10,10
+Cameroon,Africa,22,11
+Uganda,Africa,10,10
+Albania,Europe & Middle East,10,10
+Armenia,Europe & Middle East,10,10
+Nepal,Asia & Oceania,10,10
+Sint Maarten,Africa,10,10
+Falkland Islands,Americas,82,41
+Gabon,Africa,10,10
+Kuwait,Europe & Middle East,10,10
+Togo,Africa,10,10
+Suriname,Americas,10,10
+Belize,Americas,10,10
+Papua New Guinea,All Countries,15,10
+Malawi,All Countries,34,17
+Liberia,All Countries,10,10
+British Virgin Islands,All Countries,10,10
+Afghanistan,All Countries,49,10
+Zimbabwe,All Countries,35,18
+Benin,All Countries,10,10
+Barbados,All Countries,10,10
+Monaco,All Countries,10,10
+Syria,All Countries,81,41
+Uzbekistan,All Countries,10,10
+Republic of the Congo,All Countries,10,10
+Djibouti,All Countries,10,10
+French Polynesia,All Countries,10,10
+Cayman Islands,All Countries,10,10
+Kosovo,All Countries,10,10
+Curaçao,All Countries,10,10
+Vanuatu,All Countries,44,22
+Rwanda,All Countries,10,10
+Sierra Leone,All Countries,10,10
+Mongolia,All Countries,10,10
+San Marino,All Countries,10,10
+Antigua and Barbuda,All Countries,10,10
+Bermuda,All Countries,10,10
+Eswatini (Swaziland),All Countries,10,10
+Marshall Islands,All Countries,10,10
+Saint Pierre and Miquelon,All Countries,99,50
+Saint Kitts and Nevis,All Countries,10,10
+Turkmenistan,All Countries,10,10
+Grenada,All Countries,10,10
+Sudan,All Countries,10,10
+Turks and Caicos Islands,All Countries,10,10
+Aruba,All Countries,10,10
+Montenegro,All Countries,10,10
+Saint Helena,All Countries,15,10
+Kyrgyzstan,All Countries,10,10
+Yemen,All Countries,10,10
+Saint Vincent and the Grenadines,All Countries,10,10
+Niger,All Countries,10,10
+Saint Lucia,All Countries,10,10
+Nauru,All Countries,59,30
+Equatorial Guinea,All Countries,25,13
+Iran,All Countries,10,10
+Libya,All Countries,61,31
+Samoa,All Countries,10,10
+Guinea,All Countries,10,10
+Timor-Leste,All Countries,10,10
+Montserrat,All Countries,10,10
+Chad,All Countries,26,10
+Mali,All Countries,10,10
+Maldives,All Countries,10,10
+Tajikistan,All Countries,10,10
+Cabo Verde,All Countries,10,10
+Burundi,All Countries,10,10
+Guadeloupe,All Countries,10,10
+Bhutan,All Countries,10,10
+Martinique,All Countries,10,10
+Tonga,All Countries,10,10
+Mauritania,All Countries,10,10
+Dominica,All Countries,10,10
+Micronesia,All Countries,10,10
+Gambia,All Countries,10,10
+French Guiana,All Countries,10,10
+Christmas Island,All Countries,10,10
+Andorra,All Countries,10,10
+Central African Republic,All Countries,10,10
+Solomon Islands,All Countries,10,10
+Mayotte,All Countries,10,10
+Anguilla,All Countries,10,10
+Cocos (Keeling) Islands,All Countries,10,10
+Eritrea,All Countries,10,10
+Cook Islands,All Countries,10,10
+South Sudan,All Countries,10,10
+Comoros,All Countries,10,10
+Kiribati,All Countries,10,10
+São Tomé and Príncipe,All Countries,10,10
+Norfolk Island,All Countries,58,29
+Gibraltar,All Countries,10,10
+Tuvalu,All Countries,10,10
+British Indian Ocean Territory,All Countries,10,10
+Tokelau,All Countries,10,10
+Guinea-Bissau,All Countries,10,10
+Svalbard and Jan Mayen,All Countries,10,10
+Heard and McDonald Islands,All Countries,10,10
+Reunion,All Countries,73,37

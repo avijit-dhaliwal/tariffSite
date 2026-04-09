@@ -1,0 +1,205 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --foreground-rgb: 0, 0, 0;
+  --background-start-rgb: 248, 250, 252;
+  --background-end-rgb: 255, 255, 255;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer components {
+  .btn {
+    @apply px-6 py-3 rounded-md font-medium transition-all duration-200 inline-flex items-center justify-center;
+  }
+  
+  .btn-primary {
+    @apply btn bg-primary-500 text-white hover:bg-primary-600 focus:ring-2 focus:ring-primary-500/50 focus:outline-none;
+  }
+  
+  .btn-secondary {
+    @apply btn bg-secondary-500 text-white hover:bg-secondary-600 focus:ring-2 focus:ring-secondary-500/50 focus:outline-none;
+  }
+  
+  .btn-outline {
+    @apply btn border-2 border-primary-500 text-primary-500 hover:bg-primary-50 focus:ring-2 focus:ring-primary-500/50 focus:outline-none;
+  }
+
+  .section-heading {
+    @apply text-3xl md:text-4xl font-bold text-gray-800 mb-4;
+  }
+  
+  .section-subheading {
+    @apply text-lg text-gray-600 mb-8 max-w-3xl;
+  }
+}
+
+/* Remove any purple SVG arrow or other unwanted global elements */
+/* This targets the purple arrow that appears during navigation/loading */
+body > svg,
+#__next > svg,
+[data-nextjs-scroll-focus-boundary] > svg {
+  display: none !important;
+}
+
+/* Map container styling for edge-to-edge map */
+.map-container {
+  position: relative;
+  background-color: white;
+  width: 100vw !important;
+  left: 50%;
+  right: 50%;
+  margin-left: -50vw;
+  margin-right: -50vw;
+  padding: 0;
+  overflow: hidden;
+  display: block;
+  border: none;
+  max-height: 100vh;
+  height: 700px;
+}
+
+/* React Simple Maps styling */
+.rsm-geography {
+  outline: none;
+  transition: all 250ms;
+}
+
+.rsm-geography:hover {
+  opacity: 0.9;
+  stroke-width: 1px !important;
+}
+
+.rsm-geography:active {
+  opacity: 0.9;
+}
+
+/* SVG map styling */
+.rsm-svg {
+  width: 100%;
+  height: 100%;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.rsm-zoomable-group {
+  cursor: move;
+}
+
+/* Main content styling */
+body {
+  color: rgb(var(--foreground-rgb));
+  background: rgb(var(--background-start-rgb));
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+/* Navbar styling */
+.navbar {
+  padding: 1rem 0;
+  border-bottom: 1px solid #e5e7eb;
+  background-color: white;
+}
+
+/* Remove any Next.js specific navigation UI elements */
+[data-nextjs-dialog-overlay],
+[data-nextjs-dialog],
+[data-nextjs-dialog-content],
+[data-nextjs-scroll-focus-boundary] {
+  display: none !important;
+}
+
+/* Fix layout issues */
+main {
+  overflow-x: hidden;
+  width: 100%;
+  position: relative;
+}
+
+/* View mode tabs styling */
+.view-mode-tabs {
+  position: relative;
+  z-index: 1000;
+  margin-top: -10px;
+  background-color: white;
+  padding: 0;
+  border-radius: 8px;
+  display: inline-flex;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+.view-mode-tabs .inline-flex {
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.view-mode-tabs button {
+  font-weight: 500;
+  transition: all 0.2s ease;
+  border-color: #e5e7eb;
+  min-width: 150px;
+}
+
+.view-mode-tabs button:first-child {
+  border-right: 0;
+}
+
+.view-mode-tabs button:last-child {
+  border-left: 0;
+}
+
+/* Tab switcher styles - similar to provided UI example */
+.tab-switcher {
+  border-radius: 0.5rem;
+  overflow: hidden;
+  display: inline-flex;
+  border: 1px solid #e5e7eb;
+  margin: 1rem auto;
+}
+
+.tab-switcher button {
+  padding: 0.75rem 2rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.tab-switcher button.active {
+  background-color: #3b82f6;
+  color: white;
+}
+
+.tab-switcher button:not(.active) {
+  background-color: #f9fafb;
+  color: #4b5563;
+}
+
+.tab-switcher button:hover:not(.active) {
+  background-color: #f3f4f6;
+}
+
+/* Typography */
+h1, h2, h3, h4, h5, h6 {
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+p {
+  margin-bottom: 1rem;
+  line-height: 1.5;
+}
